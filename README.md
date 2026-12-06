@@ -2,21 +2,18 @@
 
 **10–15 minút · jeden súbor · jeden nový test**
 
-E-shop sľubuje: **pri nákupe od 50 € vrátane je doprava zadarmo. Inak stojí 4,90 €.** Dva pripravené testy prechádzajú, ale v aplikácii je chyba. Nájdi ju testom hraničnej hodnoty.
+E-shop sľubuje **dopravu zadarmo od 50 € vrátane**. Pri nižšej sume stojí **4,90 €**. V aplikácii je chyba. Skús ju odhaliť testom pre nákup presne 50 €.
 
-## Tvoja misia
+## Tvoje odkazy
 
-1. V GitKrakene **naklonuj svoj pridelený repozitár**. Pozri si jeho výsledkovú stránku cez odkaz v popise repozitára.
-2. V textovom editore otvor **testy.csv**. Doplň jeden test pre nákup presne **50 €**. Zachovaj poradie: `názov,suma,očakávaná doprava`. Čísla píš s desatinnou bodkou.
-3. Ulož súbor, prezri **diff**, sprav **Stage → Commit → Push**.
-4. Na GitHube otvor **Actions**, počkaj na dokončenie behu a obnov výsledkovú stránku. Over, že report ukazuje tvoj commit. **Červený test môže znamenať, že si práve odhalila chybu!**
+- [Repozitár](https://github.com/stano-pekarovic/wta-25-git-mini-zadanie)
+- [Výsledková stránka](https://stano-pekarovic.github.io/wta-25-git-mini-zadanie/)
 
-Do Discordu pošli odkaz na výsledok a jednu vetu: **čo si očakávala a čo aplikácia spravila?** Pri záseku pošli číslo kroku a znenie chyby.
+## Postup
 
-**Bonus – pull:** na webe GitHubu uprav názov svojho scenára, ulož commit do `main` a cez Pull si ho prevezmi do počítača. Predtým maj všetky lokálne zmeny commitnuté a pushnuté.
+1. Prijmi GitHub pozvánku, ak ti prišla. V GitKrakene naklonuj **svoj repozitár z odkazu vyššie**.
+2. V naklonovanom priečinku otvor **testy.csv** v textovom editore. Je hneď vedľa tohto README, netreba ho hľadať v podpriečinkoch. Dva pripravené testy ponechaj a na nový riadok pridaj test pre **50 €**.
+3. Dodrž poradie `názov,suma,očakávaná doprava`. Čísla píš s bodkou, bunky oddeľ čiarkou. Súbor ulož, prezri diff a sprav **Stage → Commit → Push**.
+4. Otvor svoju **výsledkovú stránku** a chvíľu počkaj. Nové výsledky si načíta sama; keď v tabuľke uvidíš svoj nový scenár, kontrola je dokončená. **Červený test môže znamenať, že si našla chybu!**
 
-<details>
-<summary>Nemáš pridelený repozitár?</summary>
-
-Použi **Use this template → Create a new repository**, vyber svoj účet, názov `moj-qa-lab` a Public. V novom repozitári nastav **Settings → Pages → Source: GitHub Actions**. V Actions spusti workflow **QA misia** cez Run workflow. Až potom naklonuj svoj nový repozitár. Odkaz na report nájdeš v súhrne behu.
-</details>
+Do Discordu pošli odkaz na výsledok a jednu vetu: **čo si očakávala a čo aplikácia spravila?** Pri záseku pošli číslo kroku a znenie chyby alebo screenshot.
