@@ -1,25 +1,22 @@
-# Mini úloha: precvič si Git 🧪
+# QA misia: odhaľ chybu v doprave 🛒
 
-**10–15 minút · GitHub + GitKraken + textový editor**
+**10–15 minút · jeden súbor · jeden nový test**
 
-## 1. Vytvor si vlastný repozitár
+E-shop sľubuje: **pri nákupe od 50 € vrátane je doprava zadarmo. Inak stojí 4,90 €.** Dva pripravené testy prechádzajú, ale v aplikácii je chyba. Nájdi ju testom hraničnej hodnoty.
 
-V [tejto šablóne](https://github.com/stano-pekarovic/wta-25-git-mini-zadanie) klikni na **Use this template → Create a new repository**. Vyber svoj účet, názov `moj-git-trening` a **Public**. Potvrď vytvorenie.
+## Tvoja misia
 
-## 2. Naklonuj ho
+1. V GitKrakene **naklonuj svoj pridelený repozitár**. Pozri si jeho výsledkovú stránku cez odkaz v popise repozitára.
+2. V textovom editore otvor **testy.csv**. Doplň jeden test pre nákup presne **50 €**. Zachovaj poradie: `názov,suma,očakávaná doprava`. Čísla píš s desatinnou bodkou.
+3. Ulož súbor, prezri **diff**, sprav **Stage → Commit → Push**.
+4. Na GitHube otvor **Actions**, počkaj na dokončenie behu a obnov výsledkovú stránku. Over, že report ukazuje tvoj commit. **Červený test môže znamenať, že si práve odhalila chybu!**
 
-Vo **svojom novom repozitári** skopíruj adresu cez **Code → HTTPS** a v GitKrakene použi **Clone**. V adrese má byť tvoje GitHub meno.
+Do Discordu pošli odkaz na výsledok a jednu vetu: **čo si očakávala a čo aplikácia spravila?** Pri záseku pošli číslo kroku a znenie chyby.
 
-## 3. Uprav → commit → push
+**Bonus – pull:** na webe GitHubu uprav názov svojho scenára, ulož commit do `main` a cez Pull si ho prevezmi do počítača. Predtým maj všetky lokálne zmeny commitnuté a pushnuté.
 
-V počítači otvor [testy.md](testy.md) v textovom editore. Doplň očakávaný výsledok pri troch testoch a súbor ulož. Testy iba navrhuješ, aplikáciu nepotrebuješ.
+<details>
+<summary>Nemáš pridelený repozitár?</summary>
 
-V GitKrakene skontroluj **diff**, sprav **Stage → Commit** so správou `Doplnenie testov` a potom **Push**. Na GitHube over, že tam svoje úpravy vidíš.
-
-## 4. Vyskúšaj pull
-
-Keď máš všetko commitnuté a pushnuté, otvor `testy.md` **na webe GitHubu**. Cez ceruzku doplň jednu vetu do časti „Čo som si vyskúšala“ a ulož cez **Commit changes** priamo do `main`.
-
-V GitKrakene sprav **Pull**. Znovu otvor lokálny súbor a over, že sa veta objavila aj v počítači.
-
-**Hotovo!** Pošli do Discordu odkaz na svoj repozitár. Ak sa zasekneš, napíš číslo kroku a čo ti aplikácia vypísala. 🙂
+Použi **Use this template → Create a new repository**, vyber svoj účet, názov `moj-qa-lab` a Public. V novom repozitári nastav **Settings → Pages → Source: GitHub Actions**. V Actions spusti workflow **QA misia** cez Run workflow. Až potom naklonuj svoj nový repozitár. Odkaz na report nájdeš v súhrne behu.
+</details>
