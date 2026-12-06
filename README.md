@@ -1,28 +1,25 @@
-# Môj prvý Git projekt 🧪
+# Mini úloha: precvič si Git 🧪
 
-Mini zadanie pre Women Tester Academy po prvej lekcii Gitu. Precvičíš si vytvorenie vlastného repozitára na GitHube a cyklus **clone → úprava → stage → commit → push → pull**. Počítaj približne s 20–30 minútami.
+**10–15 minút · GitHub + GitKraken + textový editor**
 
-## Začni tu
+## 1. Vytvor si vlastný repozitár
 
-**Najprv si otvor [zadanie krok za krokom](ZADANIE.md).** Z tejto šablóny si vytvor vlastný repozitár a klonuj až ten. Každá účastníčka pracuje vo svojom repozitári a vlastným tempom.
+V [tejto šablóne](https://github.com/stano-pekarovic/wta-25-git-mini-zadanie) klikni na **Use this template → Create a new repository**. Vyber svoj účet, názov `moj-git-trening` a **Public**. Potvrď vytvorenie.
 
-| Súbor | Na čo slúži |
-| --- | --- |
-| [ZADANIE.md](ZADANIE.md) | Celý postup a kontrola výsledku |
-| [PODKLADY.md](PODKLADY.md) | Krátke požiadavky na modelovú prihlasovaciu stránku |
-| [testy.md](testy.md) | Rozpracovaný testovací checklist, ktorý doplníš |
-| [POMOC.md](POMOC.md) | Pomoc pri najčastejších zásekoch |
+## 2. Naklonuj ho
 
-## Môj projekt
+Vo **svojom novom repozitári** skopíruj adresu cez **Code → HTTPS** a v GitKrakene použi **Clone**. V adrese má byť tvoje GitHub meno.
 
-**Popis:** DOPLŇ jednou vetou, čo budeš v tomto repozitári precvičovať.
+## 3. Uprav → commit → push
 
-**Čo sa chcem naučiť:** DOPLŇ jednu vec, ktorú si chceš pri práci s Gitom ujasniť.
+V počítači otvor [testy.md](testy.md) v textovom editore. Doplň očakávaný výsledok pri troch testoch a súbor ulož. Testy iba navrhuješ, aplikáciu nepotrebuješ.
 
-## Moja reflexia
+V GitKrakene skontroluj **diff**, sprav **Stage → Commit** so správou `Doplnenie testov` a potom **Push**. Na GitHube over, že tam svoje úpravy vidíš.
 
-DOPLŇ až v poslednom kroku zadania priamo na webe GitHubu: čo ti išlo ľahko alebo čo si si potrebovala zopakovať?
+## 4. Vyskúšaj pull
 
----
+Keď máš všetko commitnuté a pushnuté, otvor `testy.md` **na webe GitHubu**. Cez ceruzku doplň jednu vetu do časti „Čo som si vyskúšala“ a ulož cez **Commit changes** priamo do `main`.
 
-Podklady k lekcii: [Git workshop](https://github.com/stano-pekarovic/git-workshop).
+V GitKrakene sprav **Pull**. Znovu otvor lokálny súbor a over, že sa veta objavila aj v počítači.
+
+**Hotovo!** Pošli do Discordu odkaz na svoj repozitár. Ak sa zasekneš, napíš číslo kroku a čo ti aplikácia vypísala. 🙂
